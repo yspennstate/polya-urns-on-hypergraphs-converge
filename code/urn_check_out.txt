@@ -1,0 +1,38 @@
+==============================================================================
+two triangles sharing an edge: m=4, N=2, hyperedges (1-based) [(1, 2, 3), (2, 3, 4)]
+  maximizer w = ['0', '1/2', '1/2', '0'] certified by KKT (exact)
+  sigma = I(H)w = ['1', '1'],  q = ['1/2', '1', '1', '1/2']
+  dim K = 1, basis: [[-0.0, -0.7071, 0.7071, 0.0]]
+  R = 200 copies, B(0) = (1,...,1), n_max = 1000000
+  n=  10000: median |I(H)x(n)-sigma|_inf = 0.0064;  max |Pi_K log x(n) - Pi_K(log B(0)+e(n))| = 2.7e-15
+  n= 100000: median |I(H)x(n)-sigma|_inf = 0.0020;  max |Pi_K log x(n) - Pi_K(log B(0)+e(n))| = 3.6e-15
+  n=1000000: median |I(H)x(n)-sigma|_inf = 0.0006;  max |Pi_K log x(n) - Pi_K(log B(0)+e(n))| = 3.3e-15
+  exponents q_i                      : [0.5, 1.0, 1.0, 0.5]
+  slope of log B_i(n), n in [100000,1000000] (median): [0.4987, 1.0009, 1.001, 0.4978]
+  log B_i(n)/log n at n=1000000 (median)  : [0.4827, 1.0003, 0.9995, 0.4936]
+  Pi_K log x(n): median |change from n=100000 to n=1000000| = 0.0027;  sd over copies at n=1000000 = [1.31]
+  e(n): median |e(n2)-e(n1)|_inf = 0.0541
+  x(n_max): median [0.0004, 0.5021, 0.4969, 0.0005]
+  min over copies and i in V_+ of x_i(n_max) = 0.0004
+    x_2(n_max) quantiles 5/25/50/75/95%: [0.066, 0.284, 0.502, 0.723, 0.975]
+    x_3(n_max) quantiles 5/25/50/75/95%: [0.024, 0.276, 0.497, 0.716, 0.933]
+  time 60.1 s
+==============================================================================
+path with three edges: m=4, N=3, hyperedges (1-based) [(1, 2), (2, 3), (3, 4)]
+  maximizer w = ['0', '1/2', '1/2', '0'] certified by KKT (exact)
+  sigma = I(H)w = ['1/2', '1', '1/2'],  q = ['2/3', '1', '1', '2/3']
+  dim K = 1, basis: [[0.5, -0.5, 0.5, -0.5]]
+  R = 200 copies, B(0) = (1,...,1), n_max = 1000000
+  n=  10000: median |I(H)x(n)-sigma|_inf = 0.0365;  max |Pi_K log x(n) - Pi_K(log B(0)+e(n))| = 6.8e-14
+  n= 100000: median |I(H)x(n)-sigma|_inf = 0.0175;  max |Pi_K log x(n) - Pi_K(log B(0)+e(n))| = 2.3e-13
+  n=1000000: median |I(H)x(n)-sigma|_inf = 0.0081;  max |Pi_K log x(n) - Pi_K(log B(0)+e(n))| = 1.5e-12
+  exponents q_i                      : [0.6667, 1.0, 1.0, 0.6667]
+  slope of log B_i(n), n in [100000,1000000] (median): [0.6689, 1.0035, 1.0015, 0.6662]
+  log B_i(n)/log n at n=1000000 (median)  : [0.6551, 1.0289, 1.0291, 0.6469]
+  Pi_K log x(n): median |change from n=100000 to n=1000000| = 0.0131;  sd over copies at n=1000000 = [1.258]
+  e(n): median |e(n2)-e(n1)|_inf = 0.0254
+  x(n_max): median [0.0028, 0.4966, 0.4986, 0.0025]
+  min over copies and i in V_+ of x_i(n_max) = 0.3548
+    x_2(n_max) quantiles 5/25/50/75/95%: [0.474, 0.491, 0.497, 0.501, 0.508]
+    x_3(n_max) quantiles 5/25/50/75/95%: [0.474, 0.493, 0.499, 0.501, 0.508]
+  time 84.4 s
