@@ -2,6 +2,8 @@
 
 Yitzchak Shmalo, December 2026.
 
+DOI: https://doi.org/10.5281/zenodo.24853242
+
 In the Pólya urn on a finite hypergraph, every vertex holds a bin of balls, and at each step every hyperedge adds one
 ball to one of its vertices, chosen with probability proportional to the current numbers of balls. Alves, Barros and
 Lima (arXiv:2310.00159, Nonlinearity 38 (2025)) conjectured that the vector of proportions converges almost surely on
