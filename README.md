@@ -13,7 +13,7 @@ interior of the polytope of maximizers of their Lyapunov function, the logarithm
 exponent times the logarithm of the number of steps, and the limit lies on the boundary of the simplex with
 probability 0 or 1. The proof uses a conservation law for the logarithms of the counts in the directions of the kernel
 of the incidence matrix; for the graph urn in continuous time this is the charge of Holmes and Kleptsyn, used in the
-author's earlier paper (doi:10.5281/zenodo.24833542).
+author's earlier paper (doi:10.5281/zenodo.24384466).
 
 ## Files
 
