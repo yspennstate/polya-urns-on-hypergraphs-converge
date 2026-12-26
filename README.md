@@ -17,7 +17,7 @@ author's earlier paper (doi:10.5281/zenodo.24384466).
 
 ## Files
 
-- `main.tex`, `main.pdf`: the paper.
+- `main.tex`, [`main.pdf`](main.pdf): the paper.
 - `code/urn_check.py`: simulates the urn on two small hypergraphs, certifies the maximizers in exact arithmetic, and
   checks the conservation law and the growth exponents; output in `code/urn_check_out.txt`. Python 3 with numpy.
 
